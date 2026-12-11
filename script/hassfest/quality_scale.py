@@ -387,7 +387,6 @@ INTEGRATIONS_WITHOUT_QUALITY_SCALE_FILE = [
     "futurenow",
     "garadget",
     "garages_amsterdam",
-    "gardena_bluetooth",
     "gc100",
     "gdacs",
     "generic",
