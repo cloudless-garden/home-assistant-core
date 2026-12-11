@@ -17,6 +17,9 @@
         "data": {
           "address": "[%key:common::config_flow::data::device%]"
         },
+        "data_description": {
+          "address": "The Gardena device discovered via Bluetooth. Only devices that are not set up yet are listed."
+        },
         "description": "[%key:component::bluetooth::config::step::user::description%]"
       }
     }
